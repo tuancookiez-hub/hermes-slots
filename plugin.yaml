@@ -1,0 +1,13 @@
+name: hermes-slots
+version: "0.1.0"
+description: "A grimy little slot machine pet for Hermes Desktop, drawn as low-resolution pixel art. It sits in the bottom right corner above the app, like the Hermes pet, takes no layout space and can be dragged anywhere. Drag its lever down and let go (or click the machine) to spin a five by three screen for play coins: three in a line pays across, down or diagonally, on 20 lines, so about three pulls in four pay something, and a line of sevens pays 100 times the bet. Bet any whole number of coins. A piggy bank beside it keeps coins safe and pays 1% interest an hour, worked out from saved timestamps. Sound effects are CC0 clips by Kenney, built into the plugin, and can be switched off. Disclosures: coins are play money inside the plugin and cannot be bought, sold or cashed out; no network requests, no model calls and no background processes; spins use the browser's random numbers and the published pay table; the game is stored in Hermes Desktop plugin storage on this machine. Hermes has no plugin area for this kind of overlay, so the plugin adds its own element to the page and removes it when unloaded."
+author: tuancookiez
+license: MIT
+manifest_version: 1
+kind: standalone
+requires_hermes: ">=0.22.7"
+
+provides_tools: []
+provides_hooks: []
+requires_env: []
+tags: [desktop, companion, game]

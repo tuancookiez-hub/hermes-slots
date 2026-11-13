@@ -1,0 +1,14 @@
+{
+  "name": "hermes-slots-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Source of desktop/plugin.js. `npm ci && npm run build` regenerates it.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
