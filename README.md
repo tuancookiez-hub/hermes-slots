@@ -59,3 +59,7 @@ The rules are in `desktop-src/src/engine.js` (pure functions, with tests), the d
 ## Disclosures
 
 No network requests, no model calls, no background processes. The game is kept in Hermes Desktop plugin storage on this machine. Hermes has no plugin area for a floating element, so the plugin adds its own element and style tag to the page and removes both when unloaded.
+
+## Support
+
+<a href="https://ko-fi.com/tuandev"><img src="https://raw.githubusercontent.com/tuancookiez-hub/.github/main/assets/kofi.png" width="640" alt="Buy me a coffee: scan the code or click to open ko-fi.com/tuandev"></a>
