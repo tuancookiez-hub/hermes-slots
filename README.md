@@ -1,5 +1,7 @@
 # Hermes Slots (Slot Pet)
 
+[![License: MIT](https://img.shields.io/github/license/tuancookiez-hub/hermes-slots)](LICENSE) [![JavaScript](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-slots)](https://github.com/tuancookiez-hub/hermes-slots) [![Hermes plugin](https://img.shields.io/badge/Hermes-Desktop%20plugin-7C3AED)](https://hermesagent.com/marketplace/hermes-slots) [![Last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-slots)](https://github.com/tuancookiez-hub/hermes-slots/commits/main)
+
 A grimy little slot machine pet for Hermes Desktop. It sits above the app in the bottom right corner, like the Hermes pet, takes no layout space and can be dragged anywhere. It is a sibling of Hermes Plant and is built the same way.
 
 ![The machine paying out a line of bells](docs/images/machine.png)
